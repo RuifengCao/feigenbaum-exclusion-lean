@@ -7,16 +7,16 @@ date-released: "2026-12-21"
 license: MIT
 repository-code: "https://github.com/RuifengCao/feigenbaum-exclusion-lean"
 authors:
-  - family-names: Song
-    given-names: Xidan
-    email: liuqingdamafen@whu.edu.cn
-    orcid: "https://orcid.org/0000-0003-2612-6296"
-    affiliation: "School of Computer Science, Wuhan University, Wuhan 430072, China"
   - family-names: Cao
     given-names: Ruifeng
     email: ruifeng.cao@manchester.ac.uk
     orcid: "https://orcid.org/0000-0001-9077-9561"
     affiliation: "School of Engineering, The University of Manchester, Manchester M13 9PL, United Kingdom"
+  - family-names: Song
+    given-names: Xidan
+    email: liuqingdamafen@whu.edu.cn
+    orcid: "https://orcid.org/0000-0003-2612-6296"
+    affiliation: "School of Computer Science, Wuhan University, Wuhan 430072, China"
 keywords:
   - Feigenbaum constants
   - algebraic exclusion
