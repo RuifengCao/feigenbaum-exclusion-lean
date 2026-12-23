@@ -4,7 +4,7 @@ Pure-kernel **Lean 4** formalization and exact-integer verification suite accomp
 
 > **Certified Quantitative Algebraic Exclusion for Feigenbaum and Classical Constants in Lean 4**  
 > Ruifeng Cao\* and Xidan Song\* (*joint first authors, equal contribution, co-corresponding authors*)  
-> Preprint: `hexagon:2612.05635v1` (`HEX 1.0`, submitted December 21, 2026, under review)  
+> Preprint: `hexagon:2612.05635` (`HEX 1.0`, resubmitted December 23, 2026, under review)  
 > Companion Arb, lattice, Galois, and Witt-ring verification suite: [RuifengCao/feigenbaum-arithmetic-cap](https://github.com/RuifengCao/feigenbaum-arithmetic-cap) (Release `v1.0.0`)
 
 Finite quantitative algebraic exclusion is strictly weaker than irrationality and transcendence. For every constant treated here ($e+\pi$, $e\cdot\pi$, and the period-doubling Feigenbaum constants $\delta \approx 4.6692016$ and $\alpha \approx 2.5029078$), **irrationality and transcendence remain open problems**.
