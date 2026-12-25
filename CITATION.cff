@@ -24,4 +24,4 @@ keywords:
   - lattice certificates
   - interval arithmetic
   - Farey fractions
-notes: "Companion Lean 4 formalization to Hexagon preprint hexagon:2612.05635 (HEX 1.0, initial submission 2026-12-21, revised resubmission 2026-12-23)."
+notes: "Companion Lean 4 formalization to published Hexagon preprint hexagon:2612.05635v1 (https://hexagonmath.org/2612.05635v1) (HEX 1.0, published 2026-12-23)."
