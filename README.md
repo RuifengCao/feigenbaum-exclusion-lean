@@ -7,7 +7,7 @@ Pure-kernel **Lean 4** formalization and exact-integer verification suite accomp
 > Preprint: [hexagon:2612.05635v1](https://hexagonmath.org/2612.05635v1) (`HEX 1.0`, published December 23, 2026)  
 > Companion Arb, lattice, Galois, and Witt-ring verification suite: [RuifengCao/feigenbaum-arithmetic-cap](https://github.com/RuifengCao/feigenbaum-arithmetic-cap) (Release `v1.0.0`)
 
-Finite quantitative algebraic exclusion is strictly weaker than irrationality and transcendence. For every constant treated here ($e+\pi$, $e\cdot\pi$, and the period-doubling Feigenbaum constants $\delta \approx 4.6692016$ and $\alpha \approx 2.5029078$), **irrationality and transcendence remain open problems**.
+Finite quantitative algebraic exclusion is strictly weaker than irrationality and transcendence. **Irrationality and transcendence remain open problems for both period-doubling Feigenbaum constants** ($\delta \approx 4.6692016$ and $\alpha \approx 2.5029078$). In this formalization, $e+\pi$ and $e\cdot\pi$ serve strictly as self-contained **Tier A** quantitative pipeline benchmarks proved directly from Mathlib definitions with zero external library dependencies (independent of December 2026 unrefereed Schanuel-conjecture and `AlgebraicIndependenceEPi` Lean 4 preprints currently under community specification audit and peer review).
 
 ## Trust-Base Separation and Verification Guarantees
 
